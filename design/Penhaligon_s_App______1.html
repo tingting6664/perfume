@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="zh-TW"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penhaligon&#39;s App — 商品詳情</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d93f42c79a27b6ba===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B45309',
+        'on-accent': '#FFFFFF',
+        'light-primary': '#003633',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#134E4A',
+        'light-on-primary-container': '#87BEB8',
+        'light-secondary': '#4E6260',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D1E7E4',
+        'light-on-secondary-container': '#546866',
+        'light-tertiary': '#4C2412',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#673A26',
+        'light-on-tertiary-container': '#E4A58B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF8',
+        'light-on-background': '#191C1C',
+        'light-surface': '#F8FAF8',
+        'light-surface-dim': '#D9DAD9',
+        'light-surface-bright': '#F8FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F2',
+        'light-surface-container': '#EDEEED',
+        'light-surface-container-high': '#E7E8E7',
+        'light-surface-container-highest': '#E1E3E1',
+        'light-on-surface': '#191C1C',
+        'light-surface-variant': '#DBE4E2',
+        'light-on-surface-variant': '#404847',
+        'light-outline': '#707977',
+        'light-outline-variant': '#BFC8C6',
+        'light-inverse-surface': '#2E3130',
+        'light-inverse-on-surface': '#F0F1F0',
+        'light-inverse-primary': '#9AD1CB',
+        'dark-primary': '#9AD1CB',
+        'dark-on-primary': '#003734',
+        'dark-primary-container': '#134E4A',
+        'dark-on-primary-container': '#87BEB8',
+        'dark-secondary': '#B5CBC8',
+        'dark-on-secondary': '#213432',
+        'dark-secondary-container': '#394D4B',
+        'dark-on-secondary-container': '#A7BDBA',
+        'dark-tertiary': '#F9B89D',
+        'dark-on-tertiary': '#4D2513',
+        'dark-tertiary-container': '#673A26',
+        'dark-on-tertiary-container': '#E4A58B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111413',
+        'dark-on-background': '#E1E3E1',
+        'dark-surface': '#111413',
+        'dark-surface-dim': '#111413',
+        'dark-surface-bright': '#373A39',
+        'dark-surface-container-lowest': '#0C0F0E',
+        'dark-surface-container-low': '#191C1C',
+        'dark-surface-container': '#1D2020',
+        'dark-surface-container-high': '#282A2A',
+        'dark-surface-container-highest': '#323535',
+        'dark-on-surface': '#E1E3E1',
+        'dark-surface-variant': '#404847',
+        'dark-on-surface-variant': '#BFC8C6',
+        'dark-outline': '#899391',
+        'dark-outline-variant': '#404847',
+        'dark-inverse-surface': '#E1E3E1',
+        'dark-inverse-on-surface': '#2E3130',
+        'dark-inverse-primary': '#316763',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'media-hover': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'media-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'media-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;family=Raleway:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body {
+      font-family: "Raleway", "Noto Sans TC", sans-serif;
+    }
+    .font-headline, .font-display {
+      font-family: "Playfair Display", "Noto Sans TC", serif;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen flex flex-col pb-24">
+
+    <!-- Contextual Mobile App Header -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="px-gutter-md h-14 flex items-center justify-between gap-gutter-sm">
+        <a href="../penhaligons-storefront-mobile/PenhaligonsStorefrontMobile.html" aria-label="返回商店首頁" class="w-9 h-9 rounded border border-light-outline-variant inline-flex items-center justify-center text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        </a>
+        <span class="font-title text-title-md text-light-on-surface truncate">商品詳情</span>
+        <a href="../penhaligons-cart-mobile/PenhaligonsCartMobile.html" aria-label="開啟購物袋" class="relative w-9 h-9 rounded border border-light-outline-variant inline-flex items-center justify-center text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span id="bag-count-badge" class="absolute -top-1.5 -right-1.5 min-w-5 h-5 px-gutter-xs rounded-full bg-accent text-on-accent font-label text-label-sm inline-flex items-center justify-center tabular-nums">
+            <span>2</span>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-lg">
+
+      <!-- Full-Width Square Product Image -->
+      <div class="relative aspect-square bg-light-surface-container-low border-b border-light-outline-variant">
+        <img id="main-product-image" src="https://lh3.googleusercontent.com/aida/ALJJyrAo3KdmmTUDStbvy6rD7gcj4zbMe7JqOFzx_q5Xvmgkpl5HaMT_52u9PPdlSnYiEn3rDABPcRsXsLyy_8Y86538Ohk1qTJquf-j2qTVNLUiDMbovxixNE5Mjd_8ejIm3Zlr6XG8TTwipdp_FNC5qEN55e2gd3HfcOlXwI4bPhv7YHaZ3V9gZoHZp9WDvOjy2vRv4E27TLOWyYSixu9u287QqqR6tjjLXHRMJWk5EhZ76x8YwtgjO3wWKsPgZmk" alt="The Tragedy of Lord George" class="w-full h-full object-cover" data-stitch-original-src="7856766c10597614===../../images/perfume_lord_george.jpg">
+        <span class="absolute top-3 left-3 px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm uppercase">BEST</span>
+      </div>
+
+      <!-- Thumbnail Strip -->
+      <div class="px-gutter-md grid grid-cols-3 gap-gutter-sm">
+        <button type="button" onclick="switchGallery(&#39;../../images/perfume_lord_george.jpg&#39;, this)" class="gallery-thumb aspect-square rounded border-2 border-light-primary overflow-hidden bg-light-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAo3KdmmTUDStbvy6rD7gcj4zbMe7JqOFzx_q5Xvmgkpl5HaMT_52u9PPdlSnYiEn3rDABPcRsXsLyy_8Y86538Ohk1qTJquf-j2qTVNLUiDMbovxixNE5Mjd_8ejIm3Zlr6XG8TTwipdp_FNC5qEN55e2gd3HfcOlXwI4bPhv7YHaZ3V9gZoHZp9WDvOjy2vRv4E27TLOWyYSixu9u287QqqR6tjjLXHRMJWk5EhZ76x8YwtgjO3wWKsPgZmk" alt="公鹿瓶身" class="w-full h-full object-cover" data-stitch-original-src="7856766c10597614===../../images/perfume_lord_george.jpg">
+        </button>
+        <button type="button" onclick="switchGallery(&#39;../../images/collection_portraits_story.jpg&#39;, this)" class="gallery-thumb aspect-square rounded border border-light-outline-variant overflow-hidden bg-light-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMcGC_7npaugsYJ9vKQRlVWUzMzxqsSRTW1NwY4iQhfRR-3BFx6HO8Q-xve9Cp8EAGjGjFv4dTDVGnUm1x2d7vjUiyNJXJrQg5Ee5ElePF0rDT_xde4__UxCJYg7i2OEVsM_3-lEZBnqG-DBX0EajujCIAcRaJFo6wuKDd093rIH36Iqbzvpyphd50BDmRyFBALZyIn-Lj5LLQ4XA46s_9AYsCvR2QdoTMvKR1Vz-69zOx5IAT4iSPoS1ImHFT5vCTQxroBQ" alt="系列陳列" class="w-full h-full object-cover" data-stitch-original-src="d1d8484cd68868b6===../../images/collection_portraits_story.jpg">
+        </button>
+        <button type="button" onclick="switchGallery(&#39;../../images/hero_portraits_banner.jpg&#39;, this)" class="gallery-thumb aspect-square rounded border border-light-outline-variant overflow-hidden bg-light-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrArNf-32n1d6QDXQ4CVJZ1bY9f8Khxd-nsJF1xjiqvqEKxT1ZH-TA2VVPPPJrlzuC_1mq1GJ1PNB0MlipG7y-YWz0fjwdKCpGUwh-VPElZIblf4EdONNDWl2h1HTNk4DtNecwK7yLat2fcGJeX2SbY5Nu-HXC8824-bgI4N-0araSROYZRG0pHWaUU9cOoSLXtgjOAtPXcw1hdqVGwRIQvV7XwJc65XYzWlq9_ept9nAFVh0zdzFXbU4STbhiPCKLk" alt="情境照" class="w-full h-full object-cover" data-stitch-original-src="58f7e3342888cf31===../../images/hero_portraits_banner.jpg">
+        </button>
+      </div>
+
+      <!-- Title & Price Block -->
+      <section class="px-gutter-md flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-sm text-accent uppercase">THE PORTRAITS</span>
+          <span class="font-label text-label-sm text-light-primary">現貨 · 倫敦直送</span>
+        </div>
+        <h1 class="font-display text-headline-md text-light-on-surface">The Tragedy of Lord George</h1>
+        <p class="font-body text-body-sm text-light-on-surface-variant">喬治勳爵的悲劇淡香精（公鹿）· 75ml</p>
+        <p id="product-price" class="font-mono text-headline-md text-light-on-surface tabular-nums mt-gutter-xs">$295.00 USD</p>
+      </section>
+
+      <!-- Edition Selector -->
+      <section class="px-gutter-md flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-lg text-light-on-surface">選擇規格</span>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="selectEdition(295, this)" class="edition-btn p-gutter-sm rounded border-2 border-light-primary bg-light-surface-container-low text-left">
+            <span class="block font-title text-body-sm font-semibold text-light-on-surface">75ml 經典單瓶</span>
+            <span class="font-mono text-label-sm text-light-primary tabular-nums">$295.00 USD</span>
+          </button>
+          <button type="button" onclick="selectEdition(335, this)" class="edition-btn p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-left">
+            <span class="block font-title text-body-sm font-semibold text-light-on-surface">75ml 燙金禮盒</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">$335.00 USD</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Olfactory Pyramid -->
+      <section class="mx-gutter-md p-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-title-lg text-light-on-surface border-b border-light-outline-variant pb-gutter-xs">香氛金字塔</h2>
+        <div class="flex flex-col gap-gutter-xs font-body text-body-sm">
+          <div class="flex justify-between gap-gutter-sm py-gutter-xs border-b border-light-surface-container">
+            <span class="font-label text-label-sm text-light-primary shrink-0">前調 TOP</span>
+            <span class="text-light-on-surface text-right">陳年白蘭地 Brandy</span>
+          </div>
+          <div class="flex justify-between gap-gutter-sm py-gutter-xs border-b border-light-surface-container">
+            <span class="font-label text-label-sm text-light-primary shrink-0">中調 HEART</span>
+            <span class="text-light-on-surface text-right">經典剃鬚皂 Shaving Soap</span>
+          </div>
+          <div class="flex justify-between gap-gutter-sm py-gutter-xs">
+            <span class="font-label text-label-sm text-light-primary shrink-0">基調 BASE</span>
+            <span class="text-light-on-surface text-right">零陵香豆 · 琥珀木</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Story & Notice -->
+      <section class="mx-gutter-md p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-xs text-accent">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">redeem</span>
+          <span class="font-label text-label-lg text-light-on-surface">官方限定禮遇</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant">
+          購買正貨即贈 Mayfair 經典 2ml 針管體驗組與專屬緞帶禮袋，滿 $250.00 USD 享全球免運。
+        </p>
+      </section>
+
+    </main>
+
+    <!-- Fixed Mobile App Bottom Action Dock -->
+    <div class="fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm flex items-center gap-gutter-sm">
+      <button type="button" onclick="toggleWishlist(this)" aria-label="收藏商品" class="w-12 h-11 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary inline-flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite_border</span>
+      </button>
+      <button type="button" onclick="addCurrentToBag()" class="flex-1 h-11 rounded bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+        <span id="dock-cta-text">加入購物袋 · $295.00 USD</span>
+      </button>
+    </div>
+
+    <div id="cart-toast" role="status" aria-live="polite" class="hidden fixed bottom-20 left-4 right-4 z-50 px-gutter-md py-gutter-sm rounded bg-light-inverse-surface text-light-inverse-on-surface border border-light-outline-variant flex items-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-title-md text-light-inverse-primary" aria-hidden="true">check_circle</span>
+      <span id="cart-toast-text" class="font-body text-body-sm">已加入購物袋</span>
+    </div>
+
+  </div>
+
+  <script>
+    let bagCount = 2;
+    let currentPrice = 295;
+    let toastTimer = null;
+
+    function switchGallery(src, btn) {
+      document.getElementById('main-product-image').src = src;
+      document.querySelectorAll('.gallery-thumb').forEach((el) => {
+        el.classList.remove('border-2', 'border-light-primary');
+        el.classList.add('border', 'border-light-outline-variant');
+      });
+      btn.classList.remove('border', 'border-light-outline-variant');
+      btn.classList.add('border-2', 'border-light-primary');
+    }
+
+    function selectEdition(price, btn) {
+      currentPrice = price;
+      document.getElementById('product-price').textContent = `$${price}.00 USD`;
+      document.getElementById('dock-cta-text').textContent = `加入購物袋 · $${price}.00 USD`;
+      document.querySelectorAll('.edition-btn').forEach((el) => {
+        el.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-container-low');
+        el.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      });
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-container-low');
+    }
+
+    function addCurrentToBag() {
+      bagCount += 1;
+      document.querySelector('#bag-count-badge span').textContent = String(bagCount);
+      showToast('已將「The Tragedy of Lord George」加入購物袋');
+    }
+
+    function toggleWishlist(btn) {
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const liked = icon.textContent.trim() === 'favorite';
+      icon.textContent = liked ? 'favorite_border' : 'favorite';
+      showToast(liked ? '已移除收藏' : '已加入我的收藏');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('cart-toast');
+      document.getElementById('cart-toast-text').textContent = msg;
+      toast.classList.remove('hidden');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('hidden'), 2200);
+    }
+  </script>
+
+
+</body></html>

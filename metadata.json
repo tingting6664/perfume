@@ -1,0 +1,6 @@
+{
+  "name": "Penhaligon's — 英倫香氛精品旗艦店",
+  "description": "Penhaligon's 潘海利根奢華香氛線上精品商店：探索 Portraits 獸首肖像系列、Trade Routes 貿易路線與經典英倫香水，支援規格選擇、購物袋即時試算與會員禮遇管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

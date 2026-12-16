@@ -1,0 +1,502 @@
+<!DOCTYPE html><html lang="zh-TW"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penhaligon&#39;s App — 品牌商店首頁</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d93f42c79a27b6ba===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B45309',
+        'on-accent': '#FFFFFF',
+        'light-primary': '#003633',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#134E4A',
+        'light-on-primary-container': '#87BEB8',
+        'light-secondary': '#4E6260',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D1E7E4',
+        'light-on-secondary-container': '#546866',
+        'light-tertiary': '#4C2412',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#673A26',
+        'light-on-tertiary-container': '#E4A58B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF8',
+        'light-on-background': '#191C1C',
+        'light-surface': '#F8FAF8',
+        'light-surface-dim': '#D9DAD9',
+        'light-surface-bright': '#F8FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F2',
+        'light-surface-container': '#EDEEED',
+        'light-surface-container-high': '#E7E8E7',
+        'light-surface-container-highest': '#E1E3E1',
+        'light-on-surface': '#191C1C',
+        'light-surface-variant': '#DBE4E2',
+        'light-on-surface-variant': '#404847',
+        'light-outline': '#707977',
+        'light-outline-variant': '#BFC8C6',
+        'light-inverse-surface': '#2E3130',
+        'light-inverse-on-surface': '#F0F1F0',
+        'light-inverse-primary': '#9AD1CB',
+        'dark-primary': '#9AD1CB',
+        'dark-on-primary': '#003734',
+        'dark-primary-container': '#134E4A',
+        'dark-on-primary-container': '#87BEB8',
+        'dark-secondary': '#B5CBC8',
+        'dark-on-secondary': '#213432',
+        'dark-secondary-container': '#394D4B',
+        'dark-on-secondary-container': '#A7BDBA',
+        'dark-tertiary': '#F9B89D',
+        'dark-on-tertiary': '#4D2513',
+        'dark-tertiary-container': '#673A26',
+        'dark-on-tertiary-container': '#E4A58B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111413',
+        'dark-on-background': '#E1E3E1',
+        'dark-surface': '#111413',
+        'dark-surface-dim': '#111413',
+        'dark-surface-bright': '#373A39',
+        'dark-surface-container-lowest': '#0C0F0E',
+        'dark-surface-container-low': '#191C1C',
+        'dark-surface-container': '#1D2020',
+        'dark-surface-container-high': '#282A2A',
+        'dark-surface-container-highest': '#323535',
+        'dark-on-surface': '#E1E3E1',
+        'dark-surface-variant': '#404847',
+        'dark-on-surface-variant': '#BFC8C6',
+        'dark-outline': '#899391',
+        'dark-outline-variant': '#404847',
+        'dark-inverse-surface': '#E1E3E1',
+        'dark-inverse-on-surface': '#2E3130',
+        'dark-inverse-primary': '#316763',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'media-hover': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'media-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'media-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;family=Raleway:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body {
+      font-family: "Raleway", "Noto Sans TC", sans-serif;
+    }
+    .font-headline, .font-display {
+      font-family: "Playfair Display", "Noto Sans TC", serif;
+    }
+  </style>
+<style data-id="immersive-translate-input-injected-css"></style></head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen flex flex-col pb-24">
+
+    <!-- Mobile App Top Bar -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="px-gutter-md h-14 flex items-center justify-between gap-gutter-sm">
+        <a href="#top" class="flex items-center gap-gutter-sm">
+          <div class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center border border-light-primary">
+            <span class="font-headline text-title-md">P</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface tracking-wide leading-none">PENHALIGON&#39;S</span>
+            <span class="font-mono text-label-sm text-light-primary leading-tight">GLOBAL · USD $</span>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-gutter-xs">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" onclick="toggleSearch()" aria-label="搜尋香水" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          </button>
+
+          <a href="../penhaligons-cart-mobile/PenhaligonsCartMobile.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="開啟購物袋" class="relative inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span id="bag-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-5 h-5 px-gutter-xs rounded-full bg-accent text-on-accent tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">2</span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Expandable Mobile Search -->
+      <div id="mobile-search-bar" class="hidden px-gutter-md pb-gutter-sm">
+        <input id="search-input" type="search" placeholder="搜尋香水名稱或香調..." aria-label="搜尋香水商品" class="w-full px-gutter-md py-gutter-xs min-h-10 rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+      </div>
+    </header>
+
+    <!-- Notice Strip -->
+    <div class="bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs flex items-center gap-gutter-sm">
+      <span class="inline-flex items-center px-gutter-xs py-gutter-xs rounded-sm bg-accent text-on-accent font-label text-label-sm uppercase shrink-0">NOTICE</span>
+      <p class="font-body text-body-sm text-light-on-primary truncate">獸首系列滿 $250 USD 免運，贈 2ml 針管體驗組</p>
+    </div>
+
+    <main id="top" class="flex-1 px-gutter-md py-gutter-md flex flex-col gap-gutter-lg">
+
+      <!-- Mobile Hero Card -->
+      <section aria-label="主打活動" class="relative rounded-md overflow-hidden border border-light-outline-variant bg-light-primary min-h-[220px] flex items-end">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrArNf-32n1d6QDXQ4CVJZ1bY9f8Khxd-nsJF1xjiqvqEKxT1ZH-TA2VVPPPJrlzuC_1mq1GJ1PNB0MlipG7y-YWz0fjwdKCpGUwh-VPElZIblf4EdONNDWl2h1HTNk4DtNecwK7yLat2fcGJeX2SbY5Nu-HXC8824-bgI4N-0araSROYZRG0pHWaUU9cOoSLXtgjOAtPXcw1hdqVGwRIQvV7XwJc65XYzWlq9_ept9nAFVh0zdzFXbU4STbhiPCKLk" alt="Penhaligon&#39;s Portraits 獸首肖像系列" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="58f7e3342888cf31===../../images/hero_portraits_banner.jpg">
+        <div class="absolute inset-0 bg-gradient-to-t from-light-primary via-light-primary/75 to-transparent"></div>
+        <div class="relative z-10 p-gutter-md flex flex-col items-start gap-gutter-xs">
+          <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-accent text-on-accent font-label text-label-sm uppercase">PORTRAITS</span>
+          <h1 class="font-display text-display-lg-mobile text-light-on-primary text-balance">英國貴族莊園的香氛秘辛</h1>
+          <a href="#portraits-section" class="mt-gutter-xs inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-9 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg">
+            <span>探索獸首系列</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Horizontal Collection Story Cards -->
+      <section aria-label="精選系列分區" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-title-lg text-light-on-surface">精選系列分區</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="selectCategory(&#39;portraits&#39;)" class="flex flex-col text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <div class="aspect-[16/9] bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMcGC_7npaugsYJ9vKQRlVWUzMzxqsSRTW1NwY4iQhfRR-3BFx6HO8Q-xve9Cp8EAGjGjFv4dTDVGnUm1x2d7vjUiyNJXJrQg5Ee5ElePF0rDT_xde4__UxCJYg7i2OEVsM_3-lEZBnqG-DBX0EajujCIAcRaJFo6wuKDd093rIH36Iqbzvpyphd50BDmRyFBALZyIn-Lj5LLQ4XA46s_9AYsCvR2QdoTMvKR1Vz-69zOx5IAT4iSPoS1ImHFT5vCTQxroBQ" alt="Portraits 獸首系列" class="w-full h-full object-cover" data-stitch-original-src="d1d8484cd68868b6===../../images/collection_portraits_story.jpg">
+            </div>
+            <div class="p-gutter-sm">
+              <span class="font-label text-label-sm text-accent uppercase">PORTRAITS</span>
+              <p class="font-title text-body-sm font-semibold text-light-on-surface">獸首肖像系列</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="selectCategory(&#39;classic&#39;)" class="flex flex-col text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <div class="aspect-[16/9] bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAivU0LqenFtA1kdGTlYmGcT7yaiKB32i4maw3C_Wvff-ChnISyf_hNlqAkEvLai0EqY6yejYS6FtJK44-LtT9RexqUmphFOI_fvHDsnr4HP2MUh3cxqraf-2ddibIUh118rbcH7yDTqbirL2ftXjeBNN-dtzzIfXjag-Gyow6a3vwVXHnb_HupueajgVyjapJciQskPBwPlOhRLVpoVx62WEh0ga0nCqm6cTW7Ht6yFLfZP43q934gocm3YXuT8y0fxQ" alt="經典與貿易系列" class="w-full h-full object-cover" data-stitch-original-src="498608d76e45615f===../../images/collection_classic_story.jpg">
+            </div>
+            <div class="p-gutter-sm">
+              <span class="font-label text-label-sm text-light-primary uppercase">CLASSIC</span>
+              <p class="font-title text-body-sm font-semibold text-light-on-surface">經典與貿易系列</p>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Scrollable Filter Pills -->
+      <div class="flex items-center gap-gutter-xs overflow-x-auto pb-gutter-xs" role="tablist" aria-label="商品分類">
+        <button data-filter="all" type="button" onclick="selectCategory(&#39;all&#39;)" class="filter-chip shrink-0 px-gutter-md py-gutter-xs min-h-9 rounded bg-light-primary text-light-on-primary border border-light-primary font-label text-label-sm">全部 (8)</button>
+        <button data-filter="portraits" type="button" onclick="selectCategory(&#39;portraits&#39;)" class="filter-chip shrink-0 px-gutter-md py-gutter-xs min-h-9 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm">獸首系列 (4)</button>
+        <button data-filter="classic" type="button" onclick="selectCategory(&#39;classic&#39;)" class="filter-chip shrink-0 px-gutter-md py-gutter-xs min-h-9 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm">經典貿易 (4)</button>
+        <button data-filter="best" type="button" onclick="selectCategory(&#39;best&#39;)" class="filter-chip shrink-0 px-gutter-md py-gutter-xs min-h-9 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm">暢銷 BEST</button>
+      </div>
+
+      <!-- Portraits 2-Column Mobile Grid -->
+      <section id="portraits-section" class="collection-section flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between">
+          <h2 class="font-headline text-title-lg text-light-on-surface">Portraits 獸首肖像</h2>
+          <span class="font-label text-label-sm text-light-on-surface-variant">75ml EDP</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm items-stretch">
+          <article data-category="portraits best" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <a href="../penhaligons-product-detail-mobile/PenhaligonsProductDetailMobile.html" class="relative aspect-square bg-light-surface-container-low border-b border-light-outline-variant block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAo3KdmmTUDStbvy6rD7gcj4zbMe7JqOFzx_q5Xvmgkpl5HaMT_52u9PPdlSnYiEn3rDABPcRsXsLyy_8Y86538Ohk1qTJquf-j2qTVNLUiDMbovxixNE5Mjd_8ejIm3Zlr6XG8TTwipdp_FNC5qEN55e2gd3HfcOlXwI4bPhv7YHaZ3V9gZoHZp9WDvOjy2vRv4E27TLOWyYSixu9u287QqqR6tjjLXHRMJWk5EhZ76x8YwtgjO3wWKsPgZmk" alt="The Tragedy of Lord George" class="w-full h-full object-cover" data-stitch-original-src="7856766c10597614===../../images/perfume_lord_george.jpg">
+              <span class="absolute top-2 left-2 px-gutter-xs py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm uppercase">BEST</span>
+            </a>
+            <div class="p-gutter-sm flex flex-col flex-1 justify-between gap-gutter-sm">
+              <a href="../penhaligons-product-detail-mobile/PenhaligonsProductDetailMobile.html" class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-body-sm font-semibold text-light-on-surface leading-snug">Lord George</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant">喬治勳爵（公鹿）</p>
+              </a>
+              <div class="flex items-center justify-between pt-gutter-xs border-t border-light-surface-container">
+                <span class="font-mono text-body-sm font-semibold text-light-on-surface tabular-nums">$295</span>
+                <button type="button" onclick="addToBag(&#39;Lord George&#39;)" aria-label="加入購物袋" class="w-8 h-8 rounded bg-light-surface-container-low text-light-primary inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="portraits best" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <div class="relative aspect-square bg-light-surface-container-low border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA52IdDzfIYKG_yAdY0mksu5Aq61u65TFBUcMyu29h6Oz_zoE2s1DkhSEpXFlToE9kP-KF8cBnDYVUUznOG0L0xewLPlodWaaqR8fa-_-CD22CgJcEgpSTh2fR9X0Lyf91qbBtncjb5x6_l7oTXxVbRyxS-npf4ozjnrISV1IdAhiiME0QdkxZcApIpcnLuUH9BARu7gf16M21R4KX8dw1qvgyqy4yP16v6j39YVhvnRVjtqIelLVDX73nLz4v95g" alt="The Coveted Duchess Rose" class="w-full h-full object-cover" data-stitch-original-src="8ac235392bc93e41===../../images/perfume_duchess_rose.jpg">
+              <span class="absolute top-2 left-2 px-gutter-xs py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm uppercase">BEST</span>
+            </div>
+            <div class="p-gutter-sm flex flex-col flex-1 justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-body-sm font-semibold text-light-on-surface leading-snug">Duchess Rose</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant">蘿絲公爵夫人（狐狸）</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs border-t border-light-surface-container">
+                <span class="font-mono text-body-sm font-semibold text-light-on-surface tabular-nums">$295</span>
+                <button type="button" onclick="addToBag(&#39;Duchess Rose&#39;)" aria-label="加入購物袋" class="w-8 h-8 rounded bg-light-surface-container-low text-light-primary inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="portraits" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <div class="relative aspect-square bg-light-surface-container-low border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDb13qE1wO7PQw91g_Bu-NlKUGoiiAMsOcagQY639-lkmMFrMeA5KWDsvlgqwdp6AehkzxCC8-Nba-A3I_ez9l0i3JGvvaK8J3AHk5Jvt5232eoXyM0T82f2-KJMAqgc69prR0BEUn0nAh76jUevbS4z4RctQUiZ8rZVa4TLQL1BXnFSEZKdcidFBHVvCa88xa81dYG05xEwovDFZOO0f1a-MQrCE6KgjoBkkcJBQOSJkQpybXC_hA1Vi_e8g" alt="Changing Constance" class="w-full h-full object-cover" data-stitch-original-src="abb5b528e4dcf3d9===../../images/perfume_constance.jpg">
+              <span class="absolute top-2 left-2 px-gutter-xs py-gutter-xs rounded-sm bg-accent text-on-accent font-label text-label-sm uppercase">NEW</span>
+            </div>
+            <div class="p-gutter-sm flex flex-col flex-1 justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-body-sm font-semibold text-light-on-surface leading-snug">Changing Constance</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant">善變的康斯坦絲</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs border-t border-light-surface-container">
+                <span class="font-mono text-body-sm font-semibold text-light-on-surface tabular-nums">$295</span>
+                <button type="button" onclick="addToBag(&#39;Changing Constance&#39;)" aria-label="加入購物袋" class="w-8 h-8 rounded bg-light-surface-container-low text-light-primary inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="portraits" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <div class="relative aspect-square bg-light-surface-container-low border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSoLi1NVg9KaQ010H38WriPoKYcgLVyp6cBYrK69N_0M0hH-iEs0PnvPQPt8i_qpV7vr5zbFEKjTOsIbMr6Vxk90kkiCuxpOHcHYSY1WgnpwzOyapLm7s3azPMX7yEFon8drpnM6CqRv4iMiJk_eGp7JZOY8RuFm5jb3d-vFHguwuAHCo497SWTPyw4gtXYjFzlq-TeIZ9IVeVTeSDD69fRcYfAOCSNQpWXuTDjfMripoCIf5R-Uk" alt="Clandestine Clara" class="w-full h-full object-cover" data-stitch-original-src="d29752e6bb70f91a===../../images/perfume_clara.jpg">
+            </div>
+            <div class="p-gutter-sm flex flex-col flex-1 justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-body-sm font-semibold text-light-on-surface leading-snug">Clandestine Clara</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant">秘密的克拉拉</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs border-t border-light-surface-container">
+                <span class="font-mono text-body-sm font-semibold text-light-on-surface tabular-nums">$295</span>
+                <button type="button" onclick="addToBag(&#39;Clandestine Clara&#39;)" aria-label="加入購物袋" class="w-8 h-8 rounded bg-light-surface-container-low text-light-primary inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Classic & Trade Routes 2-Column Mobile Grid -->
+      <section id="classic-section" class="collection-section flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between">
+          <h2 class="font-headline text-title-lg text-light-on-surface">經典英倫與貿易路線</h2>
+          <span class="font-label text-label-sm text-light-on-surface-variant">100ml</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm items-stretch">
+          <article data-category="classic best" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <div class="relative aspect-square bg-light-surface-container-low border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCvXQsEZt_YOYTIRX4GhCifmPYRTZlRP9kMBtCNcL0NW6MhV7vD0SWpPPeyfzamY3q1HJozyg-kmRWjw4FnpoABUykvi6vYVyVyOWi5TL4fpFaXx0oXRFkLqOxAjCN4b1sfHG8qk7bgAep22EugmwOoWyA-h19YaFPTXcCotKGmbf17R1CWYB8lmv-Gb4wOHCYSDIh1vc9vxClPtfP1nmnB7VFBQYdty9EVIYICZor5USCa8EszSrmouw" alt="Halfeti Eau de Parfum" class="w-full h-full object-cover" data-stitch-original-src="64de4b3ed30e4733===../../images/perfume_halfeti.jpg">
+              <span class="absolute top-2 left-2 px-gutter-xs py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm uppercase">BEST</span>
+            </div>
+            <div class="p-gutter-sm flex flex-col flex-1 justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-body-sm font-semibold text-light-on-surface leading-snug">Halfeti EDP</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant">黑玫瑰與沉香</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs border-t border-light-surface-container">
+                <span class="font-mono text-body-sm font-semibold text-light-on-surface tabular-nums">$265</span>
+                <button type="button" onclick="addToBag(&#39;Halfeti EDP&#39;)" aria-label="加入購物袋" class="w-8 h-8 rounded bg-light-surface-container-low text-light-primary inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="classic best" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <div class="relative aspect-square bg-light-surface-container-low border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIh5hp635nMIatlnLd75YdUy7jSL7Fd6bJ9mF2rNnL3KdZcdFCJgSN6cy7rH2qhixTB1fr3aEanXhF4SsEB4lM8N2nQozAnYQsr1buVitKCYNbe8GGzHZ4oj_6iQ9mKMqOIFAXyPDQZZNpXeX6R4tYVt_h2DneN_LI_ATE62QT03DIMr0yklkUl7f6bpIbLgYvQ58azGTsXzX6PMpu3CzjI6FlgESA-yaEjo9Dg8FUbZZgOGocoQ" alt="Luna Eau de Toilette" class="w-full h-full object-cover" data-stitch-original-src="8214652a5cb9d2f3===../../images/perfume_luna.jpg">
+              <span class="absolute top-2 left-2 px-gutter-xs py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm uppercase">BEST</span>
+            </div>
+            <div class="p-gutter-sm flex flex-col flex-1 justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-body-sm font-semibold text-light-on-surface leading-snug">Luna EDT</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant">月亮女神淡香水</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs border-t border-light-surface-container">
+                <span class="font-mono text-body-sm font-semibold text-light-on-surface tabular-nums">$225</span>
+                <button type="button" onclick="addToBag(&#39;Luna EDT&#39;)" aria-label="加入購物袋" class="w-8 h-8 rounded bg-light-surface-container-low text-light-primary inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="classic" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <div class="relative aspect-square bg-light-surface-container-low border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBautljLQxIoruqStwT_mry8pnjn2yIRlxwXDZyyXBYk-AgkBWE15E1wCbIq1OnoZkmhZfuZF9QBCH-UHwfWVOs5l0EhBAOBBLmCzvWdOCn9qHCHw8Fo_XFpdVkryAL5_E9uaWykbGgXezpLEamb23RTi0hK9vSUnIp-opVQeS8Kltmi6Ei8gjYMP6N1OwLtgkXDG71cpejPaJqTlGQ7qwvdwgoZrYzUn-0J1Cbj4EH1YeVOy0UXsSaN-0" alt="Empressa Eau de Parfum" class="w-full h-full object-cover" data-stitch-original-src="a752c9817bffb032===../../images/perfume_empressa.jpg">
+              <span class="absolute top-2 left-2 px-gutter-xs py-gutter-xs rounded-sm bg-accent text-on-accent font-label text-label-sm uppercase">LIMITED</span>
+            </div>
+            <div class="p-gutter-sm flex flex-col flex-1 justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-body-sm font-semibold text-light-on-surface leading-snug">Empressa EDP</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant">廣藿之匣淡香精</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs border-t border-light-surface-container">
+                <span class="font-mono text-body-sm font-semibold text-light-on-surface tabular-nums">$265</span>
+                <button type="button" onclick="addToBag(&#39;Empressa EDP&#39;)" aria-label="加入購物袋" class="w-8 h-8 rounded bg-light-surface-container-low text-light-primary inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="classic" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <div class="relative aspect-square bg-light-surface-container-low border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbcZKyE_IAeRvPYkb-VzYAk8WompVYx7sNhU1Na5uCRL7QjJRNoYC6Ui1yMZjggrL7MTHyQKVuvAu9eym4Ahgl6l9VcqCxbtHwjmp01x_Og6KbQuJ4kkMKaAixJiWQ9aRX_u9BKsnIU7WlU9veciBQtgmA989FRMwc0uPmTW7e9tndI9JJrI3BRs8ERf-wzRiIiaAkglPQUAJln9Qpzk1vXY0Ns3j_7Xd1QL3ltlkxeV9ILj7rArIFzg" alt="Quercus Cologne" class="w-full h-full object-cover" data-stitch-original-src="e4745d27424ea1d5===../../images/perfume_quercus.jpg">
+              <span class="absolute top-2 left-2 px-gutter-xs py-gutter-xs rounded-sm bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-sm uppercase">SOLD OUT</span>
+            </div>
+            <div class="p-gutter-sm flex flex-col flex-1 justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-body-sm font-semibold text-light-on-surface leading-snug">Quercus Cologne</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant">皇家橡樹古龍水</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs border-t border-light-surface-container">
+                <span class="font-mono text-body-sm font-semibold text-light-on-surface-variant tabular-nums">$195</span>
+                <button type="button" disabled aria-label="已售罄" class="w-8 h-8 rounded bg-light-surface-container-high text-light-on-surface-variant inline-flex items-center justify-center cursor-not-allowed">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove_shopping_cart</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Fixed Mobile App Bottom Tab Bar -->
+    <nav aria-label="App 底部導覽" class="fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-lowest border-t border-light-outline-variant h-16 grid grid-cols-4">
+      <a href="#top" class="flex flex-col items-center justify-center gap-gutter-xs text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm">首頁</span>
+      </a>
+      <a href="../penhaligons-collections-mobile/PenhaligonsCollectionsMobile.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">grid_view</span>
+        <span class="font-label text-label-sm">系列</span>
+      </a>
+      <a href="../penhaligons-cart-mobile/PenhaligonsCartMobile.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+        <span class="font-label text-label-sm">購物袋</span>
+      </a>
+      <a href="../penhaligons-member-mobile/PenhaligonsMemberMobile.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm">會員</span>
+      </a>
+    </nav>
+
+    <div id="cart-toast" role="status" aria-live="polite" class="hidden fixed bottom-20 left-4 right-4 z-50 px-gutter-md py-gutter-sm rounded bg-light-inverse-surface text-light-inverse-on-surface border border-light-outline-variant flex items-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-title-md text-light-inverse-primary" aria-hidden="true">check_circle</span>
+      <span id="cart-toast-text" class="font-body text-body-sm">已加入購物袋</span>
+    </div>
+
+  </div>
+
+  <script>
+    let bagCount = 2;
+    let toastTimer = null;
+
+    function toggleSearch() {
+      const bar = document.getElementById('mobile-search-bar');
+      if (bar) bar.classList.toggle('hidden');
+    }
+
+    function addToBag(productName) {
+      bagCount += 1;
+      const badge = document.querySelector('#bag-count-badge span');
+      if (badge) badge.textContent = String(bagCount);
+      const toast = document.getElementById('cart-toast');
+      const toastText = document.getElementById('cart-toast-text');
+      if (toast && toastText) {
+        toastText.textContent = `已將「${productName}」加入購物袋`;
+        toast.classList.remove('hidden');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.add('hidden'), 2200);
+      }
+    }
+
+    function selectCategory(filter) {
+      document.querySelectorAll('.filter-chip').forEach((chip) => {
+        const isActive = chip.getAttribute('data-filter') === filter;
+        if (isActive) {
+          chip.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border-light-outline-variant');
+          chip.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+        } else {
+          chip.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+          chip.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border-light-outline-variant');
+        }
+      });
+
+      document.querySelectorAll('.collection-section').forEach((sec) => {
+        const cards = sec.querySelectorAll('.product-card');
+        let visible = 0;
+        cards.forEach((card) => {
+          const cats = (card.getAttribute('data-category') || '').split(' ');
+          const match = filter === 'all' || cats.includes(filter);
+          card.classList.toggle('hidden', !match);
+          if (match) visible += 1;
+        });
+        sec.classList.toggle('hidden', visible === 0);
+      });
+    }
+  </script>
+
+
+</body></html>

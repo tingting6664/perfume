@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #B45309;
+  --color-on-accent: #FFFFFF;
+
+  --color-light-primary: #003633;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #134E4A;
+  --color-light-on-primary-container: #87BEB8;
+
+  --color-light-secondary: #4E6260;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #D1E7E4;
+  --color-light-on-secondary-container: #546866;
+
+  --color-light-tertiary: #4C2412;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #673A26;
+  --color-light-on-tertiary-container: #E4A58B;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F8FAF8;
+  --color-light-on-background: #191C1C;
+  --color-light-surface: #F8FAF8;
+  --color-light-surface-dim: #D9DAD9;
+  --color-light-surface-bright: #F8FAF8;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F4F2;
+  --color-light-surface-container: #EDEEED;
+  --color-light-surface-container-high: #E7E8E7;
+  --color-light-surface-container-highest: #E1E3E1;
+  --color-light-on-surface: #191C1C;
+  --color-light-surface-variant: #DBE4E2;
+  --color-light-on-surface-variant: #404847;
+  --color-light-outline: #707977;
+  --color-light-outline-variant: #BFC8C6;
+  --color-light-inverse-surface: #2E3130;
+  --color-light-inverse-on-surface: #F0F1F0;
+  --color-light-inverse-primary: #9AD1CB;
+
+  --font-display: "Playfair Display", "Noto Sans TC", serif;
+  --font-headline: "Playfair Display", "Noto Sans TC", serif;
+  --font-title: "Raleway", "Noto Sans TC", sans-serif;
+  --font-body: "Raleway", "Noto Sans TC", sans-serif;
+  --font-label: "Raleway", "Noto Sans TC", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 32px;
+}
+
+@layer base {
+  body {
+    font-family: "Raleway", "Noto Sans TC", sans-serif;
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+
+  .font-headline,
+  .font-display {
+    font-family: "Playfair Display", "Noto Sans TC", serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
